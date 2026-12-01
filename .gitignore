@@ -1,0 +1,84 @@
+# ==============================================================================
+# .gitignore strict — Zero Data Leak & Hygiène d'environnement
+# ==============================================================================
+
+# 1. Secrets, variables d'environnement et clés cryptographiques
+.env
+.env.*
+*.env
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+*.gpg
+*.asc
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+authorized_keys
+known_hosts
+*secret*
+*credentials*
+*token*
+.netrc
+.npmrc
+.pypirc
+.aws/
+.ssh/
+.gnupg/
+.kube/
+
+# 2. Métadonnées système et éditeurs (prévention des fuites d'environnement)
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 3. Fichiers temporaires, journaux, sauvegardes et brouillons d'agents
+*.log
+*.bak
+*.tmp
+*.temp
+*.orig
+.agents/workflows/*.bak
+.agents/environment.json
+scratch/
+tmp/
+temp/
+
+# 4. Dépendances, caches d'exécution et archives locales
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+coverage/
+.coverage
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.sql
+*.sqlite
+*.sqlite3
+*.db
